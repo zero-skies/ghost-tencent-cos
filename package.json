@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/MUHM/ghost-tencent-cos#readme",
   "dependencies": {
-    "cos-nodejs-sdk-v5": "^2.5.9",
+    "cos-nodejs-sdk-v5": "^3.0.0",
     "ghost-storage-base": "0.0.3"
   }
 }
